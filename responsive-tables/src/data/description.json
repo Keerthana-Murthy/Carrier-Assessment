@@ -1,0 +1,6 @@
+{
+  "Status Code Table": "The major status code is displayed in the first 2 digits of the display. The minor status code is displayed in the third digit. The major status code is also displayed on the LED indicator through the door with the first digit being the number of short flashes and the second digit being the number of long flashes.",
+  "Main Menu": "Scroll through main menu by pressing the MENU/SELECT button. Press NEXT/OPTION button to view current setting (will flash on display) and to scroll through setting options. Press MENU/SELECT button to save new setting and return to main menu. The display will flash to confirm setting selection before returning to the main menu.",
+  "Component Test Steps": "To initiate the component test sequence, the control must be in (di) mode. No thermostat demands (W, Y, G). Select component test ([E) from menu select buttons to start the component test sequence. Once initiated the furnace control will perform the following sequence: Err during a step means issue detected.",
+  "Copy Right": "All copyrighted materials used herein are the property of their respective owners."
+}

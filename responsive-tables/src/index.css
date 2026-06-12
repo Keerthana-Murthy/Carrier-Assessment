@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Seven Segment";
+  src: url("/7segment.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: normal;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    Arial,
+    sans-serif;
+}
+
+.font-led-digit {
+  font-family: "Seven Segment", monospace;
+  font-size: 1rem;
+  font-weight: normal;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.15em;
+  color: #000000;
+}
