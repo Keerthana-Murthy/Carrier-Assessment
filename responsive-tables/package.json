@@ -10,12 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/dseg14": "^4.5.3",
-    "@fontsource/dseg7": "^4.5.4",
-    "@fontsource/dseg7-modern": "^5.2.5",
-    "dseg": "^0.46.0",
     "react": "^19.2.6",
-    "react-digital-clock": "^0.1.2",
     "react-dom": "^19.2.6",
     "xlsx": "^0.18.5"
   },
